@@ -1,10 +1,13 @@
+from pathlib import Path
+
 import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
 
 pd.set_option('display.max_columns', None)
-pep = pd.read_csv('/Users/choiminseok/Desktop/최민석/야구/pitchtype_classification/pep.csv')
-uce = pd.read_csv('/Users/choiminseok/Desktop/최민석/야구/pitchtype_classification/uce.csv')
+ROOT = Path(__file__).resolve().parents[1]
+pep = pd.read_csv(ROOT / 'data' / 'raw' / 'pep.csv')
+uce = pd.read_csv(ROOT / 'data' / 'raw' / 'uce.csv')
 
 pep_loc = pep[['plate_x', 'plate_z', 'pitch_name', 'arm_angle']]
 uce_loc = uce[['plate_x', 'plate_z', 'pitch_name', 'arm_angle']]
@@ -43,4 +46,6 @@ axes[1].scatter(uce_loc['plate_x'], uce_loc['plate_z'], c = uce_loc['colors'])
 
 axes[0].set_title(f'Pepiot, arm angle = {pep_angle}, \n r^2 = {pep_fit_line[0]}')
 axes[1].set_title(f'Uceta, arm angle = {uce_angle}, \n r^2 = {uce_fit_line[0]}')
-plt.show()
+plt.tight_layout()
+plt.savefig(ROOT / 'outputs' / 'figures' / 'pepiot_uceta_location.png', dpi=150, bbox_inches='tight')
+plt.close()
