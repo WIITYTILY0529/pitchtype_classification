@@ -24,7 +24,7 @@ archive/          기존 의존성 기록
 이 폴더 전용 Python 3.12 `.venv`와 의존성을 구성했습니다. PowerShell에서 사용합니다.
 
 ```powershell
-Set-Location '<BASEBALL_ROOT>\01_Research\06_Pitchtype_Classification'
+Set-Location '<BASEBALL_ROOT>\01_Research\05_Pitchtype_Classification'
 . .\.venv\Scripts\Activate.ps1
 python -m pip check
 ```

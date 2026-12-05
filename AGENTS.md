@@ -1,6 +1,6 @@
 # AGENTS.md
 
-이 규칙은 `01_Research/06_Pitchtype_Classification/`에 적용하며 상위 [AGENTS.md](../AGENTS.md)와 함께 따릅니다.
+이 규칙은 `01_Research/05_Pitchtype_Classification/`에 적용하며 상위 [AGENTS.md](../AGENTS.md)와 함께 따릅니다.
 
 - 작업 전에 README.md와 변경 대상 파일을 읽고 기존 실행 흐름을 확인합니다.
 - 숫자_이름과 기능별 디렉터리를 유지하고, 이 프로젝트 안에서 필요한 최소 변경만 수행합니다.

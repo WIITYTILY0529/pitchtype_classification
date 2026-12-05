@@ -131,6 +131,6 @@ ax2.set_title(f'kmeans clustering, {num2} cluster')
 ax3.set_title(f'dbscan clustering, {num3} cluster')
 ax4.set_title(f'hdbscan clustering, {num4} cluster')
 
-# plt.savefig('<BASEBALL_ROOT>/01_Research/06_Pitchtype_Classification/outputs/figures/fig.png')
+# plt.savefig('<BASEBALL_ROOT>/01_Research/05_Pitchtype_Classification/outputs/figures/fig.png')
 plt.show()
 
